@@ -3,6 +3,7 @@
   "type": "module",
   "author": "David Glaeseman (https://davidglaeseman.com/)",
   "private": true,
+  "packageManager": "yarn@4.18.0",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -48,6 +49,10 @@
     "vue-tsc": "^3.4.1"
   },
   "resolutions": {
-    "esbuild": "^0.28.1"
+    "esbuild": "^0.28.1",
+    "tar": "^8.1.8",
+    "glob@npm:^13.0.6": "^14.0.9",
+    "minimatch@npm:~10.2.4": "^11.0.13",
+    "minimatch@npm:^10.2.2": "^11.0.13"
   }
 }
